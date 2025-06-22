@@ -15,6 +15,5 @@ This is a checklist for tasks that are not automated and need to be explicitly s
 1. Create a `.env` file with `GITHUB_TOKEN` (required for creating a release via Nx).  
 2. Update the "Version Compatibility" section in both `README.md` files.  
 3. Update `peerDependencies` in the `package.json` files of all libraries.
-4. Run `npm run release`, but with a `dry-run` flag    
-   a. Set `--specifier major` to release as major
+4. Run `npm run release`. Set `--specifier major` to release as major.
 5. Rebuild both libraries, validate the versions then publish
