@@ -20,17 +20,11 @@ This checklist covers manual tasks required for a major release.
   npm run build:lib:v2
   ```
 
-* Copy the built library output from `dist/**` directly into the application’s `node_modules`:
-  * `npm link` due to symlinks does not work in all cases, e.g., in tests
-
 ## Validate in an Angular Application
 
 * Generate a test Angular application using the Angular CLI.
-* Link the library:
-
-  ```sh
-  npm link angular8-yandex-maps
-  ```
+* Copy the built library output from `dist/**` directly into the application’s `node_modules`:
+  * `npm link` due to symlinks does not work in all cases, e.g., in tests
 * Configure the library according to its `README.md`.
 * Run the app’s start, build, and test scripts.
 
