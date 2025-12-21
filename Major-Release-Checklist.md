@@ -20,13 +20,8 @@ This checklist covers manual tasks required for a major release.
   npm run build:lib:v2
   ```
 
-* From the library folder, run:
-
-  ```sh
-  npm link
-  ```
-
-  ⚠️ Ensure there are **no `node_modules`** inside the library folder.
+* Copy the built library output from `dist/**` directly into the application’s `node_modules`:
+  * `npm link` due to symlinks does not work in all cases, e.g., in tests
 
 ## Validate in an Angular Application
 
