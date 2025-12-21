@@ -31,11 +31,6 @@ This checklist covers manual tasks required for a major release.
   ```sh
   npm link angular8-yandex-maps
   ```
-* Enable symlinks in `angular.json`:
-
-  ```json
-  "preserveSymlinks": true
-  ```
 * Configure the library according to its `README.md`.
 * Run the app’s start, build, and test scripts.
 
