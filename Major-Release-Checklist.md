@@ -24,7 +24,7 @@ This checklist covers manual tasks required for a major release.
 
 * Generate a test Angular application using the Angular CLI.
 * Copy the built library output from `dist/**` directly into the application’s `node_modules`:
-  * `npm link` due to symlinks does not work in all cases, e.g., in tests
+  * `npm link` due to symlinks sometimes does not work.
 * Configure the library according to its `README.md`.
 * Run the app’s start, build, and test scripts.
 
