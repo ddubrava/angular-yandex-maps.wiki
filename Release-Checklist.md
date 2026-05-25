@@ -5,7 +5,7 @@ This checklist covers manual tasks required for a major release.
 ## Prepare the Branch
 
 * Create a new branch for the release.
-* Run Nx migration scripts: [Nx Migration Guide](https://nx.dev/docs/features/automate-updating-dependencies)](https://nx.dev/docs/features/automate-updating-dependencies).
+* Run Nx migration scripts: [Nx Migration Guide](https://nx.dev/docs/features/automate-updating-dependencies).
 * Update all packages to their latest versions using:
 
   ```sh
