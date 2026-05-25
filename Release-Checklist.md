@@ -1,4 +1,4 @@
-# Major Release Checklist
+# Release Checklist
 
 This checklist covers manual tasks required for a major release.
 
