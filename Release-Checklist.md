@@ -44,7 +44,7 @@ Repeat the same process for the v3 version of the library.
 
 ## Release
 
-* Create a `.env` file containing the `GITHUB_TOKEN` (required for Nx releases).
+* Create a `.env` file containing the [GITHUB_TOKEN](https://github.com/settings/personal-access-tokens)(required for Nx releases).
 * Run the release command:
 
   ```sh
