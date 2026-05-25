@@ -5,7 +5,7 @@ This checklist covers manual tasks required for a major release.
 ## Prepare the Branch
 
 * Create a new branch for the release.
-* Run Nx migration scripts: [[Nx Migration Guide](https://nx.dev/docs/features/automate-updating-dependencies)](https://nx.dev/docs/features/automate-updating-dependencies).
+* Run Nx migration scripts: [Nx Migration Guide](https://nx.dev/docs/features/automate-updating-dependencies)](https://nx.dev/docs/features/automate-updating-dependencies).
 * Update all packages to their latest versions using:
 
   ```sh
@@ -44,7 +44,7 @@ Repeat the same process for the v3 version of the library.
 
 ## Release
 
-* Create a `.env` file containing the [GITHUB_TOKEN](https://github.com/settings/personal-access-tokens)(required for Nx releases).
+* Create a `.env` file containing the [GITHUB_TOKEN](https://github.com/settings/personal-access-tokens) (required for Nx releases).
 * Run the release command:
 
   ```sh
