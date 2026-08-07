@@ -39,6 +39,7 @@ Repeat the same process for the v3 version of the library.
 
 ## Merge and Verify
 
+* Make sure the branch follows the format "feat: update to Angular *".
 * Merge the branch into `main` if everything works.
 * Ensure documentation builds and runs correctly.
 
